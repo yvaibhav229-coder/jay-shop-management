@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jay Shop</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="navbar" role="banner">
+      <div class="container nav-inner">
+        <a class="logo" href="#home" data-nav>
+          <span class="logo-mark" aria-hidden="true"></span>
+          Jay Shop
+        </a>
+
+        <nav class="menu" aria-label="Primary">
+          <a class="menu-link" href="#home" data-nav>Home</a>
+          <a class="menu-link" href="#about" data-nav>About</a>
+          <a class="menu-link" href="#shop" data-nav>Shop</a>
+          <a class="menu-link" href="#contact" data-nav>Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button class="icon-btn" id="searchBtn" type="button" aria-label="Search">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M10.5 18a7.5 7.5 0 1 1 0-15 7.5 7.5 0 0 1 0 15Z"
+                stroke="currentColor"
+                stroke-width="2"
+              />
+              <path
+                d="M16.3 16.3 21 21"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+
+          <button class="icon-btn cart-btn" id="cartBtn" type="button" aria-label="Cart">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path
+                d="M7 7h14l-1.5 8.5a2 2 0 0 1-2 1.5H9a2 2 0 0 1-2-1.5L5 3H2"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              />
+              <path
+                d="M9.5 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2ZM17.5 21a1 1 0 1 0 0-2 1 1 0 0 0 0 2Z"
+                fill="currentColor"
+              />
+            </svg>
+            <span class="cart-badge" id="cartCount" aria-live="polite">0</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="container search-bar" id="searchBar" hidden>
+        <input class="search-input" id="searchInput" type="text" placeholder="Search products..." />
+        <button class="btn btn-soft" id="searchClose" type="button">Close</button>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero -->
+      <section class="hero section-pad" id="home">
+        <div class="container hero-grid">
+          <button class="hero-arrow" id="prevHero" type="button" aria-label="Previous slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M15 18 9 12l6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+
+          <div class="hero-text">
+            <p class="hero-kicker">New collection</p>
+            <h1 class="hero-title" id="heroTitle">White Frost</h1>
+            <p class="hero-subtitle" id="heroSubtitle">Crisp style for the modern stride</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#shop" data-nav>Shop now</a>
+              <a class="btn btn-soft" href="#about" data-nav>Learn more</a>
+            </div>
+          </div>
+
+          <div class="hero-image-wrap">
+            <img
+              class="hero-image"
+              id="heroImage"
+              alt="Sneaker product"
+              src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=80"
+            />
+          </div>
+
+          <button class="hero-arrow hero-arrow-right" id="nextHero" type="button" aria-label="Next slide">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="m9 18 6-6-6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- Featured Products -->
+      <section class="section-pad" id="shop">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Featured Products</h2>
+            <p class="section-subtitle">Minimal style, premium comfort. Add your favorites to the cart.</p>
+          </div>
+
+          <div class="product-grid" id="productGrid">
+            <article class="product-card">
+              <img
+                class="product-image"
+                alt="Sneakers"
+                src="https://images.unsplash.com/photo-1528701800489-20be9c0f2a0a?auto=format&fit=crop&w=600&q=80"
+              />
+              <h3 class="product-name">Sneakers</h3>
+              <div class="product-meta">
+                <span class="product-price">$79</span>
+              </div>
+              <button class="btn btn-primary add-to-cart" type="button" data-name="Sneakers" data-price="79">
+                Add to Cart
+              </button>
+            </article>
+
+            <article class="product-card">
+              <img
+                class="product-image"
+                alt="Hoodie"
+                src="https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=600&q=80"
+              />
+              <h3 class="product-name">Hoodie</h3>
+              <div class="product-meta">
+                <span class="product-price">$49</span>
+              </div>
+              <button class="btn btn-primary add-to-cart" type="button" data-name="Hoodie" data-price="49">
+                Add to Cart
+              </button>
+            </article>
+
+            <article class="product-card">
+              <img
+                class="product-image"
+                alt="T-Shirt"
+                src="https://images.unsplash.com/photo-1520975693415-ea06c1db1b44?auto=format&fit=crop&w=600&q=80"
+              />
+              <h3 class="product-name">T-Shirt</h3>
+              <div class="product-meta">
+                <span class="product-price">$29</span>
+              </div>
+              <button class="btn btn-primary add-to-cart" type="button" data-name="T-Shirt" data-price="29">
+                Add to Cart
+              </button>
+            </article>
+
+            <article class="product-card">
+              <img
+                class="product-image"
+                alt="Jacket"
+                src="https://images.unsplash.com/photo-1520975869018-1f4bbf6c1b2c?auto=format&fit=crop&w=600&q=80"
+              />
+              <h3 class="product-name">Jacket</h3>
+              <div class="product-meta">
+                <span class="product-price">$99</span>
+              </div>
+              <button class="btn btn-primary add-to-cart" type="button" data-name="Jacket" data-price="99">
+                Add to Cart
+              </button>
+            </article>
+          </div>
+
+          <div class="cart-summary" role="status" aria-live="polite">
+            <span class="muted">Cart items:</span> <strong id="cartSummaryCount">0</strong>
+          </div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section class="section-pad section-soft" id="about">
+        <div class="container about-grid">
+          <div>
+            <h2 class="section-title">About Jay Shop</h2>
+            <p class="about-text">
+              Jay Shop brings modern fashion essentials with a clean, confident look. From fresh sneakers to everyday
+              streetwear, our collection is made to match your stride—minimal design, comfortable fit, and everyday
+              style you can trust.
+            </p>
+          </div>
+          <div class="about-badges" aria-label="Highlights">
+            <div class="badge-card">
+              <div class="badge-title">Premium feel</div>
+              <div class="badge-text">Soft materials and a clean finish.</div>
+            </div>
+            <div class="badge-card">
+              <div class="badge-title">Fast picks</div>
+              <div class="badge-text">Quick browsing and easy cart.</div>
+            </div>
+            <div class="badge-card">
+              <div class="badge-title">Modern style</div>
+              <div class="badge-text">Sneaker-led fashion for daily wear.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section class="section-pad" id="contact">
+        <div class="container">
+          <div class="section-head">
+            <h2 class="section-title">Contact</h2>
+            <p class="section-subtitle">Send a quick message. No backend needed for this demo.</p>
+          </div>
+
+          <form class="contact-card" id="contactForm">
+            <label class="field">
+              <span class="field-label">Your name</span>
+              <input class="input" name="name" type="text" placeholder="Vaibhav" required />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Email</span>
+              <input class="input" name="email" type="email" placeholder="you@example.com" required />
+            </label>
+
+            <label class="field">
+              <span class="field-label">Message</span>
+              <textarea class="input textarea" name="message" placeholder="Tell us what you’re looking for..." rows="4" required></textarea>
+            </label>
+
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="contact-note muted" id="contactNote" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p class="muted">
+          © 2026 Jay Shop. All rights reserved by Vaibhav Yadav.
+        </p>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
+
